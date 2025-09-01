@@ -31,3 +31,4 @@ Welcome to the gerbil wiki!
   <img src="imagem.jpg" alt="Gerbil fofo">
 </body>
 </html>
+![1000231424](https://github.com/user-attachments/assets/327aa192-3fe8-4cf7-81bc-c7ee0633f232)
